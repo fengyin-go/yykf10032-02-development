@@ -17,8 +17,10 @@ class RepairOrderService(BaseModuleService):
     ACTION_RULES = {"接单维修": "维修中", "申请配件": "待接单", "完工汇报": "已完工"}
     NEGATIVE_ACTIONS = ["申请配件"]
 
-    def run_action(self, entry_id: int, action: str) -> tuple[dict[str, Any] | None, str]:
-        entry, message = super().run_action(entry_id, action)
+    def run_action(
+        self, entry_id: int, action: str, remark: str | None = None
+    ) -> tuple[dict[str, Any] | None, str]:
+        entry, message = super().run_action(entry_id, action, remark)
         if entry is not None and action == "完工汇报":
             downstream = run_all_flows_for_module(self.MODULE, entry)
             if downstream:

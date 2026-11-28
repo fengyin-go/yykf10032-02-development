@@ -60,6 +60,22 @@
             >
               {{ action }}
             </button>
+            <RouterLink
+              v-if="meta.key === 'maintain_record'"
+              class="link"
+              :to="`/maintain_record/${row.id}/detail`"
+              :data-testid="`downtime-detail-${row.id}`"
+            >
+              停机凭据
+            </RouterLink>
+            <RouterLink
+              v-if="meta.key === 'patrol_task'"
+              class="link"
+              :to="`/patrol_task/${row.id}/checkin`"
+              :data-testid="`checkin-entry-${row.id}`"
+            >
+              签到入口
+            </RouterLink>
           </td>
         </tr>
         <tr v-if="!rows.length">

@@ -29,3 +29,9 @@ class EntryPayload(BaseModel):
 class ActionPayload(BaseModel):
     action: str
     remark: str | None = None
+
+
+class RemarkPayload(BaseModel):
+    """只需要一句备注/时间的子资源动作，如重新排班到 19:00。"""
+
+    remark: str | None = None

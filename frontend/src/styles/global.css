@@ -79,3 +79,22 @@ body { margin: 0; background: #f6f8fb; color: #1f2937; }
 .flow-item:last-child { border-bottom: none; }
 .flow-direction { font-weight: 600; min-width: 180px; color: var(--brand); }
 .flow-desc { color: var(--muted); }
+/* 停机日历与签到凭据 */
+.downtime-page .downtime-device { background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; margin-bottom: 14px; }
+.downtime-device-head { display: flex; align-items: center; gap: 10px; font-size: 15px; margin: 0 0 10px; }
+.downtime-device-head code { color: var(--muted); font-size: 12px; }
+.seg-status { display: inline-block; padding: 1px 8px; border-radius: 10px; background: #e8f0fe; color: #1d4ed8; font-size: 12px; }
+.seg-status.advanced { background: #fef3c7; color: #92400e; }
+.downtime-panel { margin: 14px 0; padding: 14px 16px; background: #fff; border: 1px solid var(--border); border-radius: 10px; }
+.downtime-panel-head { display: flex; justify-content: space-between; align-items: center; }
+.downtime-panel-head h3 { margin: 0 0 8px; font-size: 15px; }
+.downtime-detail { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 6px 18px; margin: 8px 0; }
+.downtime-detail dt { font-size: 12px; color: var(--muted); }
+.downtime-detail dd { margin: 0 0 6px; font-size: 13px; }
+.downtime-note { color: var(--muted); font-size: 12px; margin: 6px 0; }
+.advance-form, .reschedule-field { display: flex; align-items: center; gap: 8px; margin: 8px 0; font-size: 12px; color: var(--muted); }
+.advance-form input, .reschedule-field input { border: 1px solid var(--border); border-radius: 6px; padding: 6px 10px; width: 110px; font-size: 13px; }
+.credential-verdict { display: inline-block; margin: 4px 0; padding: 3px 12px; border-radius: 12px; font-weight: 600; font-size: 13px; }
+.credential-verdict.verdict-ok { background: #dcfce7; color: #166534; }
+.credential-verdict.verdict-wait { background: #fef9c3; color: #854d0e; }
+.credential-verdict.verdict-block { background: #fee2e2; color: #991b1b; }
